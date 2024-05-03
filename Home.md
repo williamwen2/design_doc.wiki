@@ -1,10 +1,13 @@
 # 1. Middle Tire Platform
+## 1.1 Background
 
 # 2.Service orchestration
+## 2.1 Background
 
 # 3.Best practice(In distribution Systems)
 
 ## 3.1 DB sharding
+## 3.2 Distribution Message 
 
 
 
