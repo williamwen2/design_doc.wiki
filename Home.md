@@ -1,5 +1,11 @@
-# Middle Tire Platform
+# 1. Middle Tire Platform
 
-# Service orchestration
+# 2.Service orchestration
+
+# 3.Best practice(In distribution Systems)
+
+## 3.1 DB sharding
+
+
 
 
