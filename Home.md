@@ -10,6 +10,9 @@
 ## 3.2 Load balance strategy
 ## 3.3 Distribution Message 
 
+# 4.Performance Tuning
+## 4.1 DB related
+### 4.1.1 Index 
 
 
 
