@@ -9,7 +9,7 @@
 ## 3.1 DB sharding
 ## 3.2 Load balance strategy
 ## 3.3 Distribution Message 
-## Distributed Transaction
+## 3.4 Distributed Transaction
 
 # 4.Performance Tuning
 ## 4.1 DB related
