@@ -1,4 +1,4 @@
-# 1. Middle Tire Platform
+# 1. Business Middle Platform
 ## 1.1 Background
 
 # 2.Service orchestration
