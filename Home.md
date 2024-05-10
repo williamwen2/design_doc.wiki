@@ -25,8 +25,8 @@ In the realm of distributed systems, load balancing is a critical component that
 * > Limitations: Can lead to imbalanced loads in the short term, as it does not consider server loads or response times.
 * Least Connections
 > Strategy: This strategy directs requests to the server with the fewest active connections. It aims to distribute the load based on the current load of each server.
-> Advantages: Avoids overloading busy servers, provides a more even distribution in real-time.
-> Limitations: Can be less predictable and may lead to underutilization of some servers.
+* > Advantages: Avoids overloading busy servers, provides a more even distribution in real-time.
+* > Limitations: Can be less predictable and may lead to underutilization of some servers.
 *  IP Hash:
 * Response Time-Based:
 * Weighted Methods:
