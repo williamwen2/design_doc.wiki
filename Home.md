@@ -1,12 +1,13 @@
 # 1. Business Middle Platform
 ## 1.1 Background
-The Business Middle Platform: A Unified Solution for Efficient and Scalable Operations
 In the dynamic landscape of business operations, the need for a unified middle platform has become increasingly apparent. Traditional organizational structures often result in each department developing similar systems, leading to a waste of resources and a lack of cohesive functionality. A business middle platform, however, offers a comprehensive solution that streamlines processes, enhances efficiency, and ensures scalability.
 One of the primary benefits of a middle platform is the consolidation of similar features across different departments. Instead of each unit developing its own system for handling orders, goods, or payments, a unified platform can handle these features efficiently. This not only saves resources but also facilitates future evolution. As the business grows and new requirements emerge, the middle platform can be easily adapted to accommodate these changes, ensuring that the organization remains agile and competitive.
 The formalization of architecture is another key advantage of a middle platform. It eliminates the chaos of disjointed call chains and unclear request chains, replacing them with a structured and organized flow of information. This clarity not only improves communication within the organization but also enhances system reliability and reduces the potential for errors. By centralizing key processes, the middle platform ensures accuracy and consistency, thereby improving overall operational efficiency.
-
+***Data perspective**
 From a data perspective, a middle platform offers significant advantages. It acts as a central repository for all data, ensuring that information is readily accessible and easily shared across different departments. This not only facilitates better decision-making but also enables advanced analytics and data-driven insights. By providing a unified view of business operations, the middle platform empowers organizations to make informed decisions, optimize processes, and drive innovation.
+
 In conclusion, the business middle platform represents a transformative approach to streamlining operations, enhancing efficiency, and ensuring scalability. By consolidating similar features, formalizing architecture, and centralizing data, it offers a unified solution that addresses the challenges faced by traditional organizational structures. By embracing this platform, businesses can achieve a competitive edge, drive innovation, and pave the way for future growth.
+
 # 2.Service orchestration
 ## 2.1 Background
 
