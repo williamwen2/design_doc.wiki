@@ -19,11 +19,11 @@ In the dynamic landscape of business operations, the need for a unified middle p
 ## 3.1 DB sharding
 ## 3.2 Load balance strategy
 In the realm of distributed systems, load balancing is a critical component that ensures the efficient distribution of incoming requests across multiple servers. By effectively distributing the load, load balancing strategies contribute to system scalability, high availability, and reduced response times. This essay will analyze various load balancing strategies employed in distributed systems, highlighting their advantages and limitations.
-* Round Robin:
+*** Round Robin:**
 * > Strategy: In the round-robin approach, incoming requests are distributed sequentially among available servers. For example, if there are three servers, the first request goes to Server A, the second to Server B, and the third to Server C. The sequence then repeats.
 * > Advantages: Simple to implement, provides equal load distribution over time.
 * > Limitations: Can lead to imbalanced loads in the short term, as it does not consider server loads or response times.
-* Least Connections
+*** Least Connections**
 * > Strategy: This strategy directs requests to the server with the fewest active connections. It aims to distribute the load based on the current load of each server.
 * > Advantages: Avoids overloading busy servers, provides a more even distribution in real-time.
 * > Limitations: Can be less predictable and may lead to underutilization of some servers.
