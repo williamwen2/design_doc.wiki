@@ -11,6 +11,9 @@ In the dynamic landscape of business operations, the need for a unified middle p
 
 * In conclusion, the business middle platform represents a transformative approach to streamlining operations, enhancing efficiency, and ensuring scalability. By consolidating similar features, formalizing architecture, and centralizing data, it offers a unified solution that addresses the challenges faced by traditional organizational structures. By embracing this platform, businesses can achieve a competitive edge, drive innovation, and pave the way for future growth.
 
+## 1.2 Best practice
+
+
 # 2.Service orchestration
 ## 2.1 Background
 
