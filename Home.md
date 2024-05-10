@@ -26,6 +26,9 @@ In the realm of distributed systems, load balancing is a critical component that
 * > Strategy: In the round-robin approach, incoming requests are distributed sequentially among available servers. For example, if there are three servers, the first request goes to Server A, the second to Server B, and the third to Server C. The sequence then repeats.
 * > Advantages: Simple to implement, provides equal load distribution over time.
 * > Limitations: Can lead to imbalanced loads in the short term, as it does not consider server loads or response times.
+
+***
+
 * Least Connections
 * > Strategy: This strategy directs requests to the server with the fewest active connections. It aims to distribute the load based on the current load of each server.
 * > Advantages: Avoids overloading busy servers, provides a more even distribution in real-time.
