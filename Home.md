@@ -39,7 +39,7 @@ In the realm of distributed systems, load balancing is a critical component that
 *  IP Hash:
 
 * > Strategy: IP hash distributes requests based on the client's IP address. A consistent mapping is created between the client's IP and a specific server, ensuring that requests from the same client always go to the same server.
-* > Advantages: Maintains session states, useful for applications that require sticky sessions (e.g., shopping carts).
+* > Advantages: Maintains session states, useful for applications that require sticky sessions (e.g., websocket connections, chatbot, customer service).
 * > Limitations: Can be less flexible in terms of load distribution and does not scale well with a large number of clients.
 * Response Time-Based:
 * Weighted Methods:
