@@ -52,8 +52,17 @@ In the realm of distributed systems, load balancing is a critical component that
 ***
 
 * Weighted Methods:
-* Destination Hashing:
 
+* > Strategy: In this approach, each server is assigned a weight based on its capacity or performance. Requests are distributed based on these weights, allowing for more powerful servers to handle a larger share of the load.
+* > Advantages: Allows for heterogeneous server environments, provides flexibility in load distribution.
+* > Limitations: Can be complex to manage and may require regular updates to server weights.
+
+***
+
+* Destination Hashing:
+* > Strategy: Similar to IP hashing, but instead of using IP addresses, it uses destination-specific hashing. This involves hashing the destination of the request (e.g., the database or service being accessed) and using the hash to select a server.
+* > Advantages: Maintains session states and can be used for load balancing across different types of services.
+* > Limitations: Requires careful management of hashing functions and can be less flexible.
 
 ## 3.3 Distribution Message 
 ## 3.4 Distributed Transaction
