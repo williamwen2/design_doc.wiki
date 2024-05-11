@@ -64,8 +64,13 @@ In the realm of distributed systems, load balancing is a critical component that
 * > Advantages: Maintains session states and can be used for load balancing across different types of services.
 * > Limitations: Requires careful management of hashing functions and can be less flexible.
 
-## 3.3 Distribution Message 
+## 3.3 Distribed Message 
 ## 3.4 Distributed Transaction
+### 3.4.1 TCC(advanced version)
+### 3.4.2 Sagas
+### 3.4.3 Message
+### 3.4.4 2PC(XA)
+### 3.4.53PC(XA)
 
 # 4.Performance Tuning
 ## 4.1 DB related
