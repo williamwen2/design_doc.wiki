@@ -70,7 +70,7 @@ In the realm of distributed systems, load balancing is a critical component that
 ### 3.4.2 Sagas
 ### 3.4.3 Message
 ### 3.4.4 2PC(XA)
-### 3.4.53PC(XA)
+### 3.4.5 3PC(XA)
 
 # 4.Performance Tuning
 ## 4.1 DB related
