@@ -42,6 +42,12 @@ In the realm of distributed systems, load balancing is a critical component that
 * > Advantages: Maintains session states, useful for applications that require sticky sessions (e.g., websocket connections, chatbot, customer service).
 * > Limitations: Can be less flexible in terms of load distribution and does not scale well with a large number of clients.
 * Response Time-Based:
+* > Strategy: This strategy measures the response time of each server and directs requests to the server with the shortest response time. It aims to balance the load based on the current performance of each server.
+* > Advantages: Promotes high performance by routing requests to the fastest server.
+* > Limitations: Requires additional monitoring and can be complex to implement.
+
+***
+
 * Weighted Methods:
 * Destination Hashing:
 
