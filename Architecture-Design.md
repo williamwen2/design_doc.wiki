@@ -21,6 +21,10 @@ Service orchestration is a crucial aspect of modern software development, allowi
 ## 2.2 Key points:
 * > **Capabilities are reusable**: Service orchestration enables developers to create reusable components, or capabilities, which can be leveraged across different applications. This not only saves time and effort but also ensures consistency across the organization.
 
+> * **Optimized Resource Utilization**
+Orchestration tools can optimize the use of resources by scheduling services efficiently. This can lead to cost savings by reducing the need for additional hardware or cloud resources.
+Through service orchestration, we can build multiple flows with low cost: By utilizing pre-built capabilities, developers can quickly assemble multiple flows to meet various business needs. This reduces the need for custom coding, thereby lowering the overall cost of development.
+
 
 # 3.Best practices(In distribution Systems)
 
