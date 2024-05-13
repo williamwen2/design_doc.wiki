@@ -36,6 +36,15 @@ By orchestrating services, developers can create modular applications that are e
 * > _**Enhanced Collaboration**_
 : Service orchestration fosters a collaborative environment where different teams can work on specific services without interfering with each other's work. This leads to better communication and a more cohesive development process.
 
+* > _**Robust Error Handling:**_
+Orchestration platforms often come with robust error handling mechanisms, ensuring that if one service fails, the entire process can be gracefully recovered or an alternative path can be taken to achieve the desired outcome.
+
+* > _**Compliance and Security:**_
+Service orchestration can help organizations adhere to regulatory requirements more easily. By defining and enforcing policies at the orchestration level, sensitive data can be protected and compliance checks can be automated.
+
+* > _**Visibility and Monitoring**_
+With service orchestration, it's easier to track the flow of data and transactions through an application. This transparency improves debugging and monitoring, allowing for quicker resolution of issues.
+
 
 # 3.Best practices(In distribution Systems)
 
