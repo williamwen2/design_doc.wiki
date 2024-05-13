@@ -25,6 +25,10 @@ Service orchestration is a crucial aspect of modern software development, allowi
 Orchestration tools can optimize the use of resources by scheduling services efficiently. This can lead to cost savings by reducing the need for additional hardware or cloud resources.
 Through service orchestration, we can build multiple flows with low cost: By utilizing pre-built capabilities, developers can quickly assemble multiple flows to meet various business needs. This reduces the need for custom coding, thereby lowering the overall cost of development.
 
+* > **Simplify process** of a sort of complex business flow: Service orchestration streamlines the process of creating complex business flows. By breaking down the process into smaller, manageable tasks, developers can easily understand and modify the flow, making it more efficient and maintainable.
+
+
+
 
 # 3.Best practices(In distribution Systems)
 
