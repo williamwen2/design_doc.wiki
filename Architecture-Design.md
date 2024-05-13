@@ -73,7 +73,7 @@ In the realm of distributed systems, load balancing is a critical component that
 
 ***
 
-* Destination Hashing:
+* _Destination Hashing:_
 * > Strategy: Similar to IP hashing, but instead of using IP addresses, it uses destination-specific hashing. This involves hashing the destination of the request (e.g., the database or service being accessed) and using the hash to select a server.
 * > Advantages: Maintains session states and can be used for load balancing across different types of services.
 * > Limitations: Requires careful management of hashing functions and can be less flexible.
