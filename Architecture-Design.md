@@ -19,7 +19,7 @@ In the dynamic landscape of business operations, the need for a unified middle p
 Service orchestration is a crucial aspect of modern software development, allowing organizations to build complex applications with ease. Here are three key points that highlight the importance of service orchestration:
 
 ## 2.2 Key points:
-* > C**apabilities are reusable**: Service orchestration enables developers to create reusable components, or capabilities, which can be leveraged across different applications. This not only saves time and effort but also ensures consistency across the organization.
+* > **Capabilities are reusable**: Service orchestration enables developers to create reusable components, or capabilities, which can be leveraged across different applications. This not only saves time and effort but also ensures consistency across the organization.
 
 
 # 3.Best practices(In distribution Systems)
