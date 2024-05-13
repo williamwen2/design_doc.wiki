@@ -14,6 +14,8 @@ In the dynamic landscape of business operations, the need for a unified middle p
 ## 1.2 Best practice
 ![Architecture](https://github.com/williamwen2/design_doc/blob/main/ar.jpeg)
 
+![sys](https://github.com/williamwen2/design_doc/blob/main/system.jpeg)
+
 # 2.Service orchestration
 ## 2.1 Background
 Service orchestration is a crucial aspect of modern software development, allowing organizations to build complex applications with ease. Here are three key points that highlight the importance of service orchestration:
