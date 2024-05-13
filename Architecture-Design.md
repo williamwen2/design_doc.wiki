@@ -19,15 +19,15 @@ In the dynamic landscape of business operations, the need for a unified middle p
 Service orchestration is a crucial aspect of modern software development, allowing organizations to build complex applications with ease. Here are three key points that highlight the importance of service orchestration:
 
 ## 2.2 Key points:
-* > **Capabilities are reusable**: Service orchestration enables developers to create reusable components, or capabilities, which can be leveraged across different applications. This not only saves time and effort but also ensures consistency across the organization.
+* > _**Capabilities are reusable**_: Service orchestration enables developers to create reusable components, or capabilities, which can be leveraged across different applications. This not only saves time and effort but also ensures consistency across the organization.
 
-* > **Optimized Resource Utilization:**
+* > _**Optimized Resource Utilization:**_
 Orchestration tools can optimize the use of resources by scheduling services efficiently. This can lead to cost savings by reducing the need for additional hardware or cloud resources.
 Through service orchestration, we can build multiple flows with low cost: By utilizing pre-built capabilities, developers can quickly assemble multiple flows to meet various business needs. This reduces the need for custom coding, thereby lowering the overall cost of development.
 
-* > **Simplify process** of a sort of complex business flow: Service orchestration streamlines the process of creating complex business flows. By breaking down the process into smaller, manageable tasks, developers can easily understand and modify the flow, making it more efficient and maintainable.
+* > _**Simplify process**_ of a sort of complex business flow: Service orchestration streamlines the process of creating complex business flows. By breaking down the process into smaller, manageable tasks, developers can easily understand and modify the flow, making it more efficient and maintainable.
 
-* > **Modularity and Scalability:**
+* > _**Modularity and Scalability:**_
 By orchestrating services, developers can create modular applications that are easier to scale. As business needs grow, additional services can be added without significant rework, thanks to the decoupled nature of service orchestration.
 
 
