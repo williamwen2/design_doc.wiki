@@ -30,6 +30,12 @@ Through service orchestration, we can build multiple flows with low cost: By uti
 * > _**Modularity and Scalability:**_
 By orchestrating services, developers can create modular applications that are easier to scale. As business needs grow, additional services can be added without significant rework, thanks to the decoupled nature of service orchestration.
 
+* > _**Improved Agility**_
+: Organizations that adopt service orchestration can respond faster to market changes. New services can be integrated seamlessly, and existing services can be updated independently, allowing for continuous improvement and innovation.
+
+* > _**Enhanced Collaboration**_
+: Service orchestration fosters a collaborative environment where different teams can work on specific services without interfering with each other's work. This leads to better communication and a more cohesive development process.
+
 
 # 3.Best practices(In distribution Systems)
 
