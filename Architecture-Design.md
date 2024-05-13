@@ -49,7 +49,7 @@ Service orchestration can help organizations adhere to regulatory requirements m
 With service orchestration, it's easier to track the flow of data and transactions through an application. This transparency improves debugging and monitoring, allowing for quicker resolution of issues.
 
 
-# 3.Best practices(In distribution Systems)
+# 3.Best practices(In distributed Systems)
 
 ## 3.1 DB sharding
 ## 3.2 Load balance strategy
