@@ -27,7 +27,7 @@ Through service orchestration, we can build multiple flows with low cost: By uti
 
 * > **Simplify process** of a sort of complex business flow: Service orchestration streamlines the process of creating complex business flows. By breaking down the process into smaller, manageable tasks, developers can easily understand and modify the flow, making it more efficient and maintainable.
 
-* >_ Modularity and Scalability:_
+* > **Modularity and Scalability:**
 By orchestrating services, developers can create modular applications that are easier to scale. As business needs grow, additional services can be added without significant rework, thanks to the decoupled nature of service orchestration.
 
 
