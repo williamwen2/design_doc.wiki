@@ -14,7 +14,7 @@ In the dynamic landscape of business operations, the need for a unified middle p
 ## 1.2 Best practice
 ![Architecture](https://github.com/williamwen2/design_doc/blob/main/ar.jpeg)
 
-![sys](https://github.com/williamwen2/design_doc/blob/main/system.jpeg)
+![ss](https://github.com/williamwen2/design_doc/blob/main/System%20Interaction.drawio.png)
 
 # 2.Service orchestration
 ## 2.1 Background
