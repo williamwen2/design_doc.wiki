@@ -109,4 +109,4 @@ In the realm of distributed systems, load balancing is a critical component that
 ### 4.1.1 Index 
 
 
-# 5. AWS Sulotion
+# 5. AWS Solution
