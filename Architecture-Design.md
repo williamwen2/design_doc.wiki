@@ -50,7 +50,7 @@ With service orchestration, it's easier to track the flow of data and transactio
 
 
 # 3.Best practices(In distributed Systems)
-
+## 3.0 How to handle high traffic
 ## 3.1 DB sharding
 ## 3.2 Load balance strategy
 In the realm of distributed systems, load balancing is a critical component that ensures the efficient distribution of incoming requests across multiple servers. By effectively distributing the load, load balancing strategies contribute to system scalability, high availability, and reduced response times. This essay will analyze various load balancing strategies employed in distributed systems, highlighting their advantages and limitations.
